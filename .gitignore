@@ -1,0 +1,20 @@
+# Godot
+.godot/
+.import/
+*.translation
+export.cfg
+export_credentials.cfg
+
+# Hasil export & penandatanganan (JANGAN pernah di-commit)
+build/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Android build template (dibuat lewat Project > Install Android Build Template)
+android/
+
+# Sistem
+.DS_Store
+Thumbs.db
